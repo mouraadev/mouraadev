@@ -1,23 +1,7 @@
 # Ryan Moura
 
-**AI Automation & Agents | System Integration via API and MCP**
+Developer based in São Paulo, Brazil, focused on AI automation and agents, with a background in IT support across hardware, software, networks and Windows Server environments. I build projects that integrate systems through REST APIs and MCP servers, connecting data, tools and AI models to solve real problems. I work mainly with Python and SQL, using Git and Docker, and I care about well-organized code, applying object-oriented programming, design patterns, unit testing, Clean Architecture and Domain-Driven Design.
 
-I build AI agents and automations that connect systems through APIs, cutting down manual work. Based in São Paulo, Brazil.
-
-I'm currently an AI automation intern at Leiloaria Smart, where I:
-
-- Develop AI agents with Python, TypeScript and Node.js
-- Build tools and MCP servers so agents can access company data and tools
-- Integrate platforms, Notion and internal systems through REST APIs
-- Map processes and prioritize automations by impact
-
-Before that, I spent almost three years in IT support, handling around 200 machines across several units, helping manage Windows Server environments and building small automations for repetitive tasks.
-
-
-## Technologies
+### Technologies
 
 ![Python, MySQL, AWS, Docker and Git](https://skillicons.dev/icons?i=python,mysql,aws,docker,git&theme=dark)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ryanmoura-dev/) · [ryanmoura.com](https://www.ryanmoura.com/)
