@@ -13,10 +13,6 @@ I'm currently an AI automation intern at Leiloaria Smart, where I:
 
 Before that, I spent almost three years in IT support, handling around 200 machines across several units, helping manage Windows Server environments and building small automations for repetitive tasks.
 
-## Highlights
-
-- 🏆 1st place, Credsystem React Native Hackathon 2026
-- 🏅 4th place, OpenAI Hackathon São Paulo
 
 ## Technologies
 
